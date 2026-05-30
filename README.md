@@ -1,20 +1,20 @@
+> **Accessibility Access is required for this application to work.**
+
 # ShowDesktop
 
-ShowDesktop is a lightweight macOS menu bar utility written in Swift and SwiftUI. It provides a simple interface to quickly show the desktop and restore windows, complete with global keyboard shortcut support.
+Prefer the windows way of showing the desktop? Use [ShowDesktop](https://github.com/wyznel/ShowDesktop)! It's a lightweight macOS menu bar utility written in Swift and SwiftUI. It provides a simple interface to quickly show the desktop and restore windows, complete with global keyboard shortcut.
 
 ## Features
+- [x] **Global Keyboard Shortcut**: Use `Cmd` + `Shift` + `D` to toggle desktop visibility.
+- [x] **Menu Bar Access**: Runs directly from the macOS menu bar.
 
-- **Menu Bar Access**: Runs directly from the macOS menu bar.
-- **Global Keyboard Shortcut**: Toggle desktop visibility from anywhere with a custom global shortcut (default: `Cmd + Shift + D`).
+## Works on
 
-## Requirements
-
-- macOS 13.0 or later
-- Swift 6.0 / Xcode 15.0 or later
+- macOS 14.0 or later
 
 ## Download
 
-Download latest .app from [releases](https://github.com/wyznel/ShowDesktop/releases)
+Download latest .dmg from [releases](https://github.com/wyznel/ShowDesktop/releases)
 
 ## Dependencies
 
